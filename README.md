@@ -1,9 +1,9 @@
-🌦️ Weather Dashboard
+# 🌦️ Weather Dashboard
 A simple, clean web application that fetches and displays the current weather for any city using the OpenWeatherMap API.
 
 This project was built as part of a web technology lab exercise.
 
-✨ Features
+# ✨ Features
 City Search: Get the current weather for any city in the world.
 
 Dynamic Data: Displays the following real-time data:
@@ -22,7 +22,7 @@ Error Handling: Provides a clear error message for invalid or unfound city names
 
 Responsive Design: A clean, mobile-friendly "weather card" UI.
 
-🛠️ Technologies Used
+# 🛠️ Technologies Used
 HTML5: For the basic structure of the web application.
 
 CSS3: For styling the weather card and search bar.
